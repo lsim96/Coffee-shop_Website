@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "id": 1,
+      "author": "Alice",
+      "text": "This is the first comment",
+      "timestamp": "2026-04-14T10:00:00Z",
+      "replies": [
+        {
+          "id": 2,
+          "author": "Bob",
+          "text": "Reply to first comment",
+          "timestamp": "2026-04-14T10:05:00Z",
+          "replies": [
+            {
+              "id": 3,
+              "author": "Charlie",
+              "text": "Nested reply level 2",
+              "timestamp": "2026-04-14T10:10:00Z",
+              "replies": [
+                {
+                  "id": 4,
+                  "author": "Alice",
+                  "text": "Deep reply level 3",
+                  "timestamp": "2026-04-14T10:15:00Z",
+                  "replies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "author": "David",
+          "text": "Another reply to first comment",
+          "timestamp": "2026-04-14T10:07:00Z",
+          "replies": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "author": "Eve",
+      "text": "Second top-level comment",
+      "timestamp": "2026-04-14T11:00:00Z",
+      "replies": [
+        {
+          "id": 7,
+          "author": "Frank",
+          "text": "Reply to second comment",
+          "timestamp": "2026-04-14T11:05:00Z",
+          "replies": [
+            {
+              "id": 8,
+              "author": "Grace",
+              "text": "Nested reply again",
+              "timestamp": "2026-04-14T11:10:00Z",
+              "replies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "author": "Hannah",
+      "text": "Third top-level comment with no replies",
+      "timestamp": "2026-04-14T12:00:00Z",
+      "replies": []
+    }
+  ]
+}
